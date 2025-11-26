@@ -1,0 +1,79 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+eggs/
+*.egg-info/
+pip-wheel-metadata/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+venv.bak/
+
+# Installer logs
+pip-log.txt
+
+# Unit test / coverage
+.pytest_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+.coverage.*
+
+# Logs
+logs/
+*.log
+
+# Databases
+*.sqlite3
+*.db
+database/*.db
+
+# User/system files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# IDE/editor directories
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+Icon?
+
+# Profiles, recordings and runtime data (project-specific)
+profiles/
+system_recordings/
+recordings/
+
+# Extensions build artifacts (don't ignore extension source files)
+extensions/*/node_modules/
+extensions/*/build/
+extensions/*/dist/
+*.crx
+*.pem
+*.zip
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Environments and secrets
+.env
+*.env
+
+# Python compiled
+*.pyc

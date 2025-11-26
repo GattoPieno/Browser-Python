@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Proxy Authentication",
+  "version": "1.0.0",
+  "description": "Handles proxy authentication for SOCKS5 and HTTP proxies",
+  "permissions": [
+    "webRequest",
+    "webRequestAuthProvider"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "language": "Vietnamese",
+  "theme": "Light",
+  "storage_path": "C:\\Users\\Nam\\.genlogin\\profiles",
+  "storage_radio": "use",
+  "check_proxy": false,
+  "sync_indexeddb": false,
+  "chrome_args": "",
+  "bookmarks": "Facebook|Facebook|https://www.facebook.com/\nFacebook|Notifications|https://www.facebook.com/settings?tab=notifications\nFacebook|Account Quality|https://www.facebook.com/accountquality\nFacebook|Ads Manager|https://www.facebook.com/adsmanager/manage/campaigns\nFacebook|Billing|https://www.facebook.com/ads/manager/account_settings/account_billing\nFacebook|Business Manager|https://business.facebook.com/select\nDropshipping|Amazon|https://www.amazon.com/\nDropshipping|eBay|https://ebay.com/\nDropshipping|Walmart|https://walmart.com/\nDropshipping|Shopify|https://shopify.com/"
+}

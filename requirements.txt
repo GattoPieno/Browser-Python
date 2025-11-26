@@ -1,0 +1,8 @@
+PyQt6==6.5.2
+selenium==4.15.2
+undetected-chromedriver==3.5.4
+webdriver-manager==4.0.1
+requests==2.31.0
+PySocks==1.7.1
+playwright==1.40.0
+pygetwindow==0.0.9
